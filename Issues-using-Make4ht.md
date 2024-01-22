@@ -52,7 +52,7 @@ HTML
 #### If using amsmath, mathtools or similar packages
 Tex4ht MathML code has an error when you use tools like that with MathML. [[Awnser by michal.h21](https://tex.stackexchange.com/questions/701917/make4ht-math-input-error-when-using-amsmath)].
 
-You can include [URL PARA O CFG](URL) in the configuration file to fix this.
+You can include [this configuration](https://github.com/lasseufpa/DSP-Python-Matlab-Octave-Book/blob/main/MWEs/MathInputErrorConfig/make4ht.cfg) in the make4ht configuration file to fix it.
 
 #### Figures size
 #### Tables width and position 
