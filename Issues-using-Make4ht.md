@@ -62,3 +62,6 @@ You can include [this configuration](https://github.com/lasseufpa/DSP-Python-Mat
 * Exercises (custom lists in latex)
 * Subfigures (deprecated: https://ctan.org/pkg/subfigure?lang=en)
 * Math line breaks (still not supported by Mathjax https://tex.stackexchange.com/questions/702447/make4ht-compiled-html-math-doesnt-justify-with-text)
+* algorithm bad formatting (algorithm2e package)
+* texorpdfstring duplicating text
+* hyperlinks not hyperlinking
