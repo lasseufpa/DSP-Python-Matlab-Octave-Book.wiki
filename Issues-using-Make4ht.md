@@ -7,10 +7,10 @@ Normally, to change the color of a text you can use \color or \textcolor command
 Ex.: Instead of using `\color{red} some text`, you should use `\textcolor{red}{some text}`.
 
 PDF
-<img src="https://github.com/Manky0/Bootor/assets/49418863/3465e266-a68a-49f8-b3be-a5b77b4c8eda" width="300">
+<img src="https://github.com/lasseufpa/DSP-Python-Matlab-Octave-Book/assets/49418863/0562bdda-1fa4-43fe-8711-fa4fa48b023c" width="300">
 
 HTML
-<img src="https://github.com/Manky0/Bootor/assets/49418863/6b7b9c28-28ea-4d08-81ba-60043104ee9e" width="300">
+<img src="https://github.com/lasseufpa/DSP-Python-Matlab-Octave-Book/assets/49418863/c7347fd3-6455-444a-b0e8-5f813366a7aa" width="300">
 
 
 
@@ -25,10 +25,10 @@ When using multiline math equations like
 You need to insert a line break before the last line of the equation using \\\ (two backslashes), otherwise this last line will not be rendered in the HTML output from make4ht.
 
 PDF
-<img src="https://github.com/Manky0/Bootor/assets/49418863/8ebfccf6-23e2-4659-b7d1-254fa105914f" height="200">
+<img src="https://github.com/lasseufpa/DSP-Python-Matlab-Octave-Book/assets/49418863/0562bdda-1fa4-43fe-8711-fa4fa48b023c" width="300">
 
 HTML
-<img src="https://github.com/Manky0/Bootor/assets/49418863/5755b9a8-f674-441c-a213-a43fd0d7b218" height="200">
+<img src="https://github.com/lasseufpa/DSP-Python-Matlab-Octave-Book/assets/49418863/c7347fd3-6455-444a-b0e8-5f813366a7aa" width="300">
 
 
 ### Math input errors (many specific cases)
