@@ -1,5 +1,5 @@
 ## Issues that need changes in LaTeX files
-### Colors ([MWE](URL))
+### Colors ([MWE](https://github.com/lasseufpa/DSP-Python-Matlab-Octave-Book/blob/main/MWEs/Color/color_mwe.tex))
 You can use custom colors in LaTeX using color o xcolor packages. Both packages provide a common set of commands for color manipulation, but xcolor is more flexible and supports a larger number of color models, so is the recommended approach. [[Using colors in LaTeX](https://www.overleaf.com/learn/latex/Using_colors_in_LaTeX)]
 
 Normally, to change the color of a text you can use \color or \textcolor commands. The problem is that tex4ht doesn't support \color command, so you need to use \textcolor.
@@ -7,14 +7,14 @@ Normally, to change the color of a text you can use \color or \textcolor command
 Ex.: Instead of using `\color{red} some text`, you should use `\textcolor{red}{some text}`.
 
 PDF
-<img src="https://github.com/lasseufpa/DSP-Python-Matlab-Octave-Book/assets/49418863/0562bdda-1fa4-43fe-8711-fa4fa48b023c" width="300">
+<img src="https://github.com/lasseufpa/DSP-Python-Matlab-Octave-Book/assets/49418863/22d68a56-24a2-4cb5-80f2-59a9fd264abd" width="300">
 
 HTML
-<img src="https://github.com/lasseufpa/DSP-Python-Matlab-Octave-Book/assets/49418863/c7347fd3-6455-444a-b0e8-5f813366a7aa" width="300">
+<img src="https://github.com/lasseufpa/DSP-Python-Matlab-Octave-Book/assets/49418863/593af04b-2c92-4e51-9761-ab4163f61644" width="300">
 
 
 
-### Multiple line math equations
+### Multiple line math equations ([MWE](https://github.com/lasseufpa/DSP-Python-Matlab-Octave-Book/blob/main/MWEs/MultilineMath/multiline_mwe.tex))
 
 When using multiline math equations like
 
@@ -32,10 +32,10 @@ HTML
 
 
 ### Math input errors (many specific cases)
-#### Sometimes fbox can generate an math error
+#### Sometimes fbox can generate an math error ([MWE](https://github.com/lasseufpa/DSP-Python-Matlab-Octave-Book/blob/main/MWEs/MathInputErrorLatex/Fbox/fbox.tex))
 Use \boxed instead of \fbox
 
-#### Phantom doesn't work in make4ht
+#### Phantom doesn't work in make4ht ([MWE](https://github.com/lasseufpa/DSP-Python-Matlab-Octave-Book/blob/main/MWEs/MathInputErrorLatex/Phantom/phantom.tex))
 Using \phantom directly with make4ht give us an "math input error", to avoid this you should use some package like ifpdf.
 
 Ex.: Instead of using `\phantom{=}` use `\ifpdf \phantom{=} \else \fbox{\phantom{=}} \fi`.
@@ -63,5 +63,5 @@ You can include [this configuration](https://github.com/lasseufpa/DSP-Python-Mat
 * Subfigures (deprecated: https://ctan.org/pkg/subfigure?lang=en)
 * Math line breaks (still not supported by Mathjax https://tex.stackexchange.com/questions/702447/make4ht-compiled-html-math-doesnt-justify-with-text)
 * algorithm bad formatting (algorithm2e package)
-* texorpdfstring duplicating text
+* texorpdfstring duplicating text = needs hyperref package!
 * hyperlinks not hyperlinking
